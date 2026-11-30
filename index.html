@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173d35">
+  <meta name="theme-color" content="#0e1925">
   <meta name="description" content="Cẩm nang nhỏ khám phá Seoul: những địa điểm đáng ghé thăm và món ngon Hàn Quốc nên thử.">
   <title>Khám phá Seoul | Cẩm nang du lịch</title>
   <style>
@@ -46,24 +46,28 @@
     .nav a:hover, .nav a:focus-visible { background: var(--green-light); color: var(--green); }
     .hero {
       position: relative; overflow: hidden; isolation: isolate;
-      min-height: 540px; display: grid; align-items: center;
-      padding: 86px max(28px, calc((100% - 1120px) / 2)) 92px;
-      color: white; text-align: center; background: #173d35;
+      min-height: 640px; display: grid; align-items: center;
+      padding: 72px max(28px, calc((100% - 1120px) / 2));
+      color: white; text-align: left;
+      background: radial-gradient(circle at 78% 18%, rgba(141,224,200,.12), transparent 28%), linear-gradient(135deg, #0e1925, #142631);
     }
-    .hero-photo { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 52%; }
+    .hero-photo {
+      position: absolute; z-index: 0; right: max(20px, calc((100% - 1120px) / 2));
+      bottom: 0; width: min(43%, 470px); height: 100%; object-fit: contain; object-position: center bottom;
+      filter: drop-shadow(0 20px 35px rgba(0,0,0,.28));
+    }
     .hero::before {
-      content: ""; position: absolute; z-index: -1; inset: 0;
-      background: linear-gradient(90deg, rgba(10, 20, 37, .70) 0%, rgba(14, 30, 51, .40) 48%, rgba(14, 30, 51, .08) 100%);
+      content: ""; position: absolute; z-index: 0; inset: 0;
+      background: linear-gradient(90deg, rgba(14,25,37,.98) 0%, rgba(14,25,37,.93) 44%, rgba(14,25,37,.08) 100%);
+      pointer-events: none;
     }
-    
-    .hero-inner { position: relative; z-index: 1; width: min(1120px, 100%); max-width: none; margin: 0 auto; text-align: center; }
-    .eyebrow { margin: 0 0 18px; color: #f4c6a4; font-size: .76rem; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; text-align: center; }
-    h1 { max-width: none; margin: 0 auto 16px; color: #fff; background: linear-gradient(100deg, #fff8e9 8%, #ffd39d 48%, #baffee 92%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 8px 22px rgba(4,10,27,.5)); font-size: clamp(2.5rem, 9vw, 7rem); line-height: .98; letter-spacing: -.065em; }
-    .hero h1::after { content: ""; display: block; width: clamp(120px, 18vw, 220px); height: 4px; margin: 18px auto 20px; border-radius: 9px; background: linear-gradient(90deg, #f3b48e, #a9ffe9); box-shadow: 0 0 22px rgba(169,255,233,.62); }
-    .hero-subtitle { margin: 0 auto 10px; color: #ffdbad; font-size: clamp(1.18rem, 2.6vw, 1.65rem); font-weight: 800; letter-spacing: -.02em; text-shadow: 0 3px 16px rgba(4,10,27,.55); }
-    .hero-description { max-width: 650px; margin: 0 auto; color: rgba(255,255,255,.92); font-size: clamp(1rem, 2vw, 1.18rem); }
-
-        .hero-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .hero-inner { position: relative; z-index: 1; width: min(1120px, 100%); max-width: 58%; margin: 0; text-align: left; }
+    .eyebrow { margin: 0 0 18px; color: #f4c6a4; font-size: .76rem; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; text-align: left; }
+    h1 { max-width: none; margin: 0 0 16px; color: #fff; background: linear-gradient(100deg, #fff8e9 8%, #ffd39d 48%, #baffee 92%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 8px 22px rgba(4,10,27,.5)); font-size: clamp(2.5rem, 6.2vw, 5.6rem); line-height: .98; letter-spacing: -.065em; }
+    .hero h1::after { content: ""; display: block; width: clamp(120px, 18vw, 220px); height: 4px; margin: 18px 0 20px; border-radius: 9px; background: linear-gradient(90deg, #f3b48e, #a9ffe9); box-shadow: 0 0 22px rgba(169,255,233,.62); }
+    .hero-subtitle { margin: 0 0 10px; color: #ffdbad; font-size: clamp(1.18rem, 2.6vw, 1.65rem); font-weight: 800; letter-spacing: -.02em; text-shadow: 0 3px 16px rgba(4,10,27,.55); }
+    .hero-description { max-width: 520px; margin: 0; color: rgba(255,255,255,.92); font-size: clamp(1rem, 2vw, 1.18rem); }
+    .hero-links { display: flex; justify-content: flex-start; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
     .hero-credit { position: absolute; right: 18px; bottom: 10px; margin: 0; font-size: .68rem; }
     .hero-credit a { color: rgba(255,255,255,.82); text-decoration: none; }
     .hero-credit a:hover { color: white; text-decoration: underline; }
@@ -143,6 +147,10 @@
       .grid, .game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .intro { display: block; }
       .intro p { margin-top: 12px; }
+      .hero { min-height: 600px; padding: 64px 32px 70px; }
+      .hero-photo { right: 18px; width: 42%; }
+      .hero-inner { max-width: 58%; margin: 0; }
+      .hero-links { gap: 8px; }
     }
     @media (max-width: 540px) {
       .topbar { padding: 10px 14px; gap: 6px; flex-wrap: wrap; }
@@ -150,8 +158,15 @@
       .nav { width: 100%; gap: 3px; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; }
       .nav::-webkit-scrollbar { display: none; }
       .nav a { flex: 0 0 auto; padding: 6px 8px; font-size: .78rem; }
-      .hero { min-height: 470px; padding: 66px 20px 86px; }
-      .hero-inner { width: 100%; }
+      .hero { min-height: 700px; padding: 48px 20px 0; align-items: start; text-align: center; }
+      .hero-inner { width: 100%; max-width: none; margin: 0; padding-bottom: 320px; text-align: center; }
+      .hero .eyebrow { text-align: center; }
+      .hero h1 { font-size: clamp(2.7rem, 12vw, 4rem); text-align: center; }
+      .hero h1::after { margin: 18px auto 20px; }
+      .hero-subtitle { margin-left: auto; margin-right: auto; }
+      .hero-description { margin: 0 auto; }
+      .hero-links { justify-content: center; gap: 8px; margin-top: 22px; }
+      .hero-photo { right: 50%; transform: translateX(50%); width: min(80vw, 360px); height: 320px; object-fit: contain; object-position: center bottom; }
       .hero-credit { right: 12px; bottom: 8px; }
       main { width: min(100% - 28px, 460px); }
       .intro { padding-top: 48px; }
@@ -175,7 +190,7 @@
     <div class="nav"><a href="#places">Địa điểm</a><a href="#foods">Món ngon</a><a href="#video">Video</a><a href="#games">Trò chơi</a><a href="https://github.com/phungquangminh343-bot/phungquangminh343-bot.github.io" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
   </nav>
   <header class="hero" id="top">
-    <img class="hero-photo" src="/assets/minhle-korea-cover.svg" alt="" fetchpriority="high" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true">
+    <img class="hero-photo" src="/assets/portrait-cutout.png" alt="Chân dung trong bộ vét" fetchpriority="high" decoding="async">
     <div class="hero-inner">
       <p class="eyebrow">SEOUL · CẨM NANG CỦA BẠN</p>
       <h1>MINHLE KOREA</h1>
