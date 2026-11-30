@@ -8,16 +8,16 @@
   <title>Khám phá Seoul | Cẩm nang du lịch</title>
   <style>
     :root {
-      color-scheme: light;
-      --ink: #20312d;
-      --muted: #65736e;
-      --green: #173d35;
-      --green-light: #e7f0e9;
-      --orange: #bd704d;
-      --cream: #e5ede5;
-      --paper: #f4f6f1;
-      --line: #e8e5dc;
-      --shadow: 0 16px 42px rgba(34, 49, 44, .10);
+      color-scheme: dark;
+      --ink: #e8f2f2;
+      --muted: #aabcc2;
+      --green: #8de0c8;
+      --green-light: #223b42;
+      --orange: #ffab82;
+      --cream: #0e1925;
+      --paper: #172735;
+      --line: #2b414d;
+      --shadow: 0 16px 42px rgba(0, 0, 0, .28);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 88px; }
@@ -33,7 +33,7 @@
       position: sticky; top: 0; z-index: 5;
       display: flex; align-items: center; justify-content: space-between; gap: 20px;
       padding: 13px max(24px, calc((100% - 1120px) / 2));
-      background: rgba(251, 248, 241, .93); border-bottom: 1px solid rgba(32, 49, 45, .08);
+      background: rgba(14, 25, 37, .94); border-bottom: 1px solid rgba(141, 224, 200, .12);
       backdrop-filter: blur(12px);
     }
     .brand { text-decoration: none; font-weight: 800; letter-spacing: -.03em; white-space: nowrap; }
@@ -84,13 +84,13 @@
     .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
     .visual {
       min-height: 184px; display: grid; place-items: center; position: relative; overflow: hidden;
-      background: linear-gradient(135deg, var(--wash), #fff8e9);
+      background: linear-gradient(135deg, var(--wash), #25343d);
     }
     .visual::before, .visual::after { content: none; }
     .photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     .photo-credit { position: absolute; z-index: 3; left: 8px; bottom: 8px; padding: 3px 8px; border-radius: 999px; background: rgba(20, 35, 30, .72); color: #fff; font-size: .68rem; line-height: 1.5; text-decoration: none; }
     .photo-credit:hover { background: rgba(20, 35, 30, .92); }
-    .emoji { position: absolute; z-index: 2; right: 10px; bottom: 10px; padding: 5px 8px; border-radius: 999px; background: rgba(255,254,250,.92); font-size: 1.15rem; box-shadow: 0 3px 12px rgba(20,35,30,.18); }
+    .emoji { position: absolute; z-index: 2; right: 10px; bottom: 10px; padding: 5px 8px; border-radius: 999px; background: rgba(18, 34, 45, .92); color: #eef7f6; font-size: 1.15rem; box-shadow: 0 3px 12px rgba(20,35,30,.18); }
     .card-body { padding: 17px 18px 20px; }
     .card-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 7px; }
     .number { color: var(--orange); font-size: .78rem; font-weight: 850; letter-spacing: .1em; }
@@ -99,7 +99,7 @@
     .card-body p { margin: 0; color: var(--muted); font-size: .92rem; }
     .tip { margin: 10px 0 0 !important; padding-top: 10px; border-top: 1px solid var(--line); color: #596b61 !important; font-size: .82rem !important; }
     .tip strong { color: var(--green); }
-    .video-section { margin: 38px 0 18px; padding: clamp(22px, 4vw, 38px); border: 1px solid var(--line); border-radius: 24px; background: var(--paper); box-shadow: 0 8px 28px rgba(34,49,44,.06); }
+    .video-section { margin: 38px 0 18px; padding: clamp(22px, 4vw, 38px); border: 1px solid var(--line); border-radius: 24px; background: var(--paper); box-shadow: 0 8px 28px rgba(0,0,0,.20); }
     .video-heading { margin-bottom: 18px; }
     .video-heading > p:last-child { margin: 8px 0 0; color: var(--muted); }
     .video-frame { position: relative; overflow: hidden; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: #14201d; }
@@ -109,12 +109,12 @@
     .video-link a:hover { text-decoration: underline; }
     .food-section { margin-top: 8px; padding-bottom: 64px; }
 
-    .games-section { margin: 14px 0 58px; padding: clamp(22px, 5vw, 46px); border: 1px solid rgba(23,61,53,.10); border-radius: 28px; background: radial-gradient(circle at 100% 0, rgba(243,180,142,.25), transparent 34%), linear-gradient(145deg, #edf3eb, #f8f5ec 72%); }
+    .games-section { margin: 14px 0 58px; padding: clamp(22px, 5vw, 46px); border: 1px solid rgba(23,61,53,.10); border-radius: 28px; background: radial-gradient(circle at 100% 0, rgba(255,171,130,.12), transparent 34%), linear-gradient(145deg, #142532, #192b37 72%); }
     .games-section .intro { padding: 0 0 24px; }
     .games-section .intro p { max-width: 470px; }
     .game-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-    .game-card { display: flex; min-height: 232px; flex-direction: column; overflow: hidden; border: 1px solid rgba(32,49,45,.09); border-radius: 20px; background: #f4f6f1; color: var(--ink); text-decoration: none; box-shadow: 0 5px 16px rgba(34,49,44,.06); transition: transform .22s ease, box-shadow .22s ease; }
-    .game-card:hover { transform: translateY(-5px); box-shadow: 0 17px 34px rgba(34,49,44,.15); }
+    .game-card { display: flex; min-height: 232px; flex-direction: column; overflow: hidden; border: 1px solid rgba(141,224,200,.14); border-radius: 20px; background: var(--paper); color: var(--ink); text-decoration: none; box-shadow: 0 5px 16px rgba(0,0,0,.20); transition: transform .22s ease, box-shadow .22s ease; }
+    .game-card:hover { transform: translateY(-5px); box-shadow: 0 17px 34px rgba(0,0,0,.34); }
     .game-art { position: relative; display: grid; min-height: 126px; place-items: center; overflow: hidden; color: #fff; background: linear-gradient(135deg, var(--game-a), var(--game-b)); }
     .game-art::before, .game-art::after { position: absolute; content: ""; border: 1px solid rgba(255,255,255,.20); border-radius: 50%; }
     .game-art::before { width: 150px; height: 150px; right: -34px; top: -72px; }
@@ -132,9 +132,9 @@
     .closing {
       display: flex; justify-content: space-between; align-items: center; gap: 22px;
       margin: 0 0 58px; padding: 25px 28px; border-radius: 18px;
-      background: #e9efe7; color: var(--green);
+      background: #18353b; color: var(--green);
     }
-    .closing p { max-width: 690px; margin: 4px 0 0; color: #53675f; }
+    .closing p { max-width: 690px; margin: 4px 0 0; color: var(--muted); }
     .closing .mark { flex: 0 0 auto; font-size: 2.5rem; }
     footer { padding: 24px; background: #173d35; color: rgba(255,255,255,.75); text-align: center; font-size: .87rem; }
     footer p { margin: 0; }
@@ -145,10 +145,11 @@
       .intro p { margin-top: 12px; }
     }
     @media (max-width: 540px) {
-      .topbar { padding: 11px 16px; gap: 8px; }
+      .topbar { padding: 10px 14px; gap: 6px; flex-wrap: wrap; }
       .brand { font-size: .92rem; }
-      .nav { gap: 0; }
-      .nav a { padding: 7px 9px; font-size: .82rem; }
+      .nav { width: 100%; gap: 3px; overflow-x: auto; justify-content: flex-start; scrollbar-width: none; }
+      .nav::-webkit-scrollbar { display: none; }
+      .nav a { flex: 0 0 auto; padding: 6px 8px; font-size: .78rem; }
       .hero { min-height: 470px; padding: 66px 20px 86px; }
       .hero-inner { width: 100%; }
       .hero-credit { right: 12px; bottom: 8px; }
@@ -171,7 +172,7 @@
   <a href="#main" style="position:absolute;left:-9999px;top:auto" onfocus="this.style.left='12px'" onblur="this.style.left='-9999px'">Bỏ qua điều hướng</a>
   <nav class="topbar" aria-label="Điều hướng chính">
     <a class="brand" href="#top">MINHLE KOREA <span>·</span> SEOUL</a>
-    <div class="nav"><a href="#places">Địa điểm</a><a href="#foods">Món ngon</a><a href="#games">Trò chơi</a><a href="https://github.com/phungquangminh343-bot/phungquangminh343-bot.github.io" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+    <div class="nav"><a href="#places">Địa điểm</a><a href="#foods">Món ngon</a><a href="#video">Video</a><a href="#games">Trò chơi</a><a href="https://github.com/phungquangminh343-bot/phungquangminh343-bot.github.io" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
   </nav>
   <header class="hero" id="top">
     <img class="hero-photo" src="/assets/minhle-korea-cover.svg" alt="" fetchpriority="high" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true">
@@ -184,23 +185,7 @@
     </div>
       </header>
   <main id="main">
-    <section class="video-section" aria-labelledby="video-title">
-      <div class="video-heading">
-        <p class="section-kicker">Video nổi bật</p>
-        <h2 id="video-title">Cùng xem video</h2>
-        <p>Một video được chọn dành cho bạn.</p>
-      </div>
-      <div class="video-frame">
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/RnE49DxINuI"
-          title="Video được chia sẻ trên Minhle Korea"
-          loading="lazy"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen></iframe>
-      </div>
-      <p class="video-link"><a href="https://youtu.be/RnE49DxINuI" target="_blank" rel="noopener noreferrer">Mở video trên YouTube ↗</a></p>
-    </section>
+
     <section id="places" aria-labelledby="places-title">
       <div class="intro"><div><p class="section-kicker">Đi đâu ở Seoul?</p><h2 id="places-title">10 điểm đến đáng ghé</h2></div><p>Chọn một buổi sáng ở cung điện, một chiều dạo phố và một tối ngắm thành phố lên đèn. Đây là những nơi giúp bạn cảm nhận nhiều sắc thái của Seoul.</p></div>
       <div class="grid">
@@ -230,6 +215,23 @@
         <article class="card"><div class="visual" style="--wash:#d9dfbd"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Gimbap%20Kimbap%20Korean%20food%2002.jpg?width=720" alt="Cơm cuộn gimbap" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="emoji" aria-hidden="true" hidden>🍙</span><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Gimbap%20Kimbap%20Korean%20food%2002.jpg" target="_blank" rel="noopener noreferrer">Wikimedia ↗</a></div><div class="card-body"><div class="card-meta"><span class="number">09</span><span class="tag">Ăn nhanh</span></div><h3>Gimbap</h3><p>Cơm và nhân rau, trứng hoặc thịt cuộn rong biển — tiện cho bữa trưa hoặc picnic.</p></div></article>
         <article class="card"><div class="visual" style="--wash:#f2d2a0"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotteok.jpg?width=720" alt="Bánh ngọt hotteok" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="emoji" aria-hidden="true" hidden>🥞</span><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Hotteok.jpg" target="_blank" rel="noopener noreferrer">Wikimedia ↗</a></div><div class="card-body"><div class="card-meta"><span class="number">10</span><span class="tag">Tráng miệng</span></div><h3>Hotteok</h3><p>Bánh áp chảo nóng, bên trong có nhân đường nâu, quế và các loại hạt.</p></div></article>
       </div>
+    </section>
+    <section class="video-section" id="video" aria-labelledby="video-title">
+      <div class="video-heading">
+        <p class="section-kicker">Video nổi bật</p>
+        <h2 id="video-title">Cùng xem video</h2>
+        <p>Một video được chọn dành cho bạn.</p>
+      </div>
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/RnE49DxINuI"
+          title="Video được chia sẻ trên Minhle Korea"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen></iframe>
+      </div>
+      <p class="video-link"><a href="https://youtu.be/RnE49DxINuI" target="_blank" rel="noopener noreferrer">Mở video trên YouTube ↗</a></p>
     </section>
     <section class="games-section" id="games" aria-labelledby="games-title">
       <div class="intro">
