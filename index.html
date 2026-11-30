@@ -99,6 +99,14 @@
     .card-body p { margin: 0; color: var(--muted); font-size: .92rem; }
     .tip { margin: 10px 0 0 !important; padding-top: 10px; border-top: 1px solid var(--line); color: #596b61 !important; font-size: .82rem !important; }
     .tip strong { color: var(--green); }
+    .video-section { margin: 38px 0 18px; padding: clamp(22px, 4vw, 38px); border: 1px solid var(--line); border-radius: 24px; background: var(--paper); box-shadow: 0 8px 28px rgba(34,49,44,.06); }
+    .video-heading { margin-bottom: 18px; }
+    .video-heading > p:last-child { margin: 8px 0 0; color: var(--muted); }
+    .video-frame { position: relative; overflow: hidden; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: #14201d; }
+    .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .video-link { margin: 12px 0 0; text-align: right; font-size: .88rem; }
+    .video-link a { color: var(--green); font-weight: 750; text-decoration: none; }
+    .video-link a:hover { text-decoration: underline; }
     .food-section { margin-top: 8px; padding-bottom: 64px; }
 
     .games-section { margin: 14px 0 58px; padding: clamp(22px, 5vw, 46px); border: 1px solid rgba(23,61,53,.10); border-radius: 28px; background: radial-gradient(circle at 100% 0, rgba(243,180,142,.25), transparent 34%), linear-gradient(145deg, #edf3eb, #f8f5ec 72%); }
@@ -176,6 +184,23 @@
     </div>
       </header>
   <main id="main">
+    <section class="video-section" aria-labelledby="video-title">
+      <div class="video-heading">
+        <p class="section-kicker">Video nổi bật</p>
+        <h2 id="video-title">Cùng xem video</h2>
+        <p>Một video được chọn dành cho bạn.</p>
+      </div>
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/RnE49DxINuI"
+          title="Video được chia sẻ trên Minhle Korea"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen></iframe>
+      </div>
+      <p class="video-link"><a href="https://youtu.be/RnE49DxINuI" target="_blank" rel="noopener noreferrer">Mở video trên YouTube ↗</a></p>
+    </section>
     <section id="places" aria-labelledby="places-title">
       <div class="intro"><div><p class="section-kicker">Đi đâu ở Seoul?</p><h2 id="places-title">10 điểm đến đáng ghé</h2></div><p>Chọn một buổi sáng ở cung điện, một chiều dạo phố và một tối ngắm thành phố lên đèn. Đây là những nơi giúp bạn cảm nhận nhiều sắc thái của Seoul.</p></div>
       <div class="grid">
