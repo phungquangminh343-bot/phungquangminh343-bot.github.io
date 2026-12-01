@@ -109,6 +109,9 @@
     .video-frame { position: relative; overflow: hidden; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: #14201d; }
     .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .music-player { display: block; width: 100%; height: 230px; border: 0; border-radius: 16px; background: #1c274b; }
+    .music-item + .music-item { margin-top: 26px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .music-item h3 { margin: 0 0 5px; color: var(--green); font-size: 1.25rem; }
+    .music-item > p:not(.video-link) { margin: 0 0 14px; color: var(--muted); }
     .video-link { margin: 12px 0 0; text-align: right; font-size: .88rem; }
     .video-link a { color: var(--green); font-weight: 750; text-decoration: none; }
     .video-link a:hover { text-decoration: underline; }
@@ -236,19 +239,34 @@
         <article class="card"><div class="visual" style="--wash:#f2d2a0"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Hotteok.jpg?width=720" alt="Bánh ngọt hotteok" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="emoji" aria-hidden="true" hidden>🥞</span><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Hotteok.jpg" target="_blank" rel="noopener noreferrer">Wikimedia ↗</a></div><div class="card-body"><div class="card-meta"><span class="number">10</span><span class="tag">Tráng miệng</span></div><h3>Hotteok</h3><p>Bánh áp chảo nóng, bên trong có nhân đường nâu, quế và các loại hạt.</p></div></article>
       </div>
     </section>
-    <section class="video-section music-section" id="tet-song" aria-labelledby="music-title">
+    <section class="video-section music-section" id="music" aria-labelledby="music-title">
       <div class="video-heading">
-        <p class="section-kicker">Nhạc Tết xa quê</p>
-        <h2 id="music-title">Tết này con có về không</h2>
-        <p>Một khúc pop ballad gửi những người con xa nhà: nhớ mâm cơm tất niên, cành mai cành đào và lời hẹn đoàn viên năm sau.</p>
+        <p class="section-kicker">Góc nghe nhạc</p>
+        <h2 id="music-title">Những bài hát của bạn</h2>
+        <p>Nghe trực tiếp hai ca khúc bạn vừa tạo trên Suno.</p>
       </div>
-      <iframe class="music-player"
-        src="https://suno.com/embed/1b9609ec-a6b8-4dd9-83f4-2b4dfac6e921"
-        title="Phát bài Tết này con có về không trên Suno"
-        loading="lazy"
-        allow="autoplay; encrypted-media"
-        referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      <p class="video-link"><a href="https://suno.com/song/1b9609ec-a6b8-4dd9-83f4-2b4dfac6e921" target="_blank" rel="noopener noreferrer">Mở bài hát trên Suno ↗</a></p>
+      <div class="music-item">
+        <h3>Tết này con có về không</h3>
+        <p>Khúc pop ballad gửi những người con xa nhà, nhớ mâm cơm tất niên và lời hẹn đoàn viên.</p>
+        <iframe class="music-player"
+          src="https://suno.com/embed/1b9609ec-a6b8-4dd9-83f4-2b4dfac6e921"
+          title="Phát bài Tết này con có về không trên Suno"
+          loading="lazy"
+          allow="autoplay; encrypted-media"
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <p class="video-link"><a href="https://suno.com/song/1b9609ec-a6b8-4dd9-83f4-2b4dfac6e921" target="_blank" rel="noopener noreferrer">Mở bài hát trên Suno ↗</a></p>
+      </div>
+      <div class="music-item">
+        <h3>Ơn Cha, Tình Mẹ</h3>
+        <p>Ca khúc tri ân công ơn cha mẹ, qua những hy sinh lặng thầm và tình thương luôn theo con trên đường đời.</p>
+        <iframe class="music-player"
+          src="https://suno.com/embed/e9a75fd7-e975-4508-90b1-423754128f9d"
+          title="Phát bài Ơn Cha, Tình Mẹ trên Suno"
+          loading="lazy"
+          allow="autoplay; encrypted-media"
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <p class="video-link"><a href="https://suno.com/song/e9a75fd7-e975-4508-90b1-423754128f9d" target="_blank" rel="noopener noreferrer">Mở bài hát trên Suno ↗</a></p>
+      </div>
     </section>
     <section class="video-section" id="video" aria-labelledby="video-title">
       <div class="video-heading">
